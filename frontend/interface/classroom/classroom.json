@@ -1,0 +1,40 @@
+{
+    "assetRoot": "atp:/classroom/",
+    "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+    },
+    "elements": [
+        "light",
+        "lamp-1",
+        "lamp-2",
+        "lamp-3",
+        "lamp-4",
+        "floor",
+        "table-front",
+        "chair-1",
+        "chair-2",
+        "table-left",
+        "chair-3",
+        "chair-4",
+        "table-right",
+        "chair-5",
+        "chair-6",
+        "wall-north",
+        "wainscot-north",
+        "wall-south",
+        "wainscot-south",
+        "wall-west",
+        "wainscot-west",
+        "wall-east",
+        "wainscot-east",
+        "door",
+        "book",
+        "notebook",
+        "sheet",
+        "paper-stack",
+        "pen-1",
+        "pen-2"
+    ]
+}

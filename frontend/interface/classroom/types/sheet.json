@@ -1,0 +1,30 @@
+{
+    "type": "Box",
+    "dimensions": {
+        "x": 0.21,
+        "y": 0.008,
+        "z": 0.297
+    },
+    "color": {
+        "red": 248,
+        "green": 248,
+        "blue": 244
+    },
+    "dynamic": true,
+    "density": 100,
+    "gravity": {
+        "x": 0,
+        "y": -9.8,
+        "z": 0
+    },
+    "velocity": {
+        "x": 0,
+        "y": -0.05,
+        "z": 0
+    },
+    "damping": 0.8,
+    "angularDamping": 0.95,
+    "grab": {
+        "grabbable": true
+    }
+}

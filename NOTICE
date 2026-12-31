@@ -1,0 +1,29 @@
+Thrive-XR Simulator
+Copyright 2026-2027 Thrive-XR Simulator
+
+Autores
+  Fabiola Sáez-Delgado <fsaez@ucsc.cl>
+  Pilar Jara-Coatt
+  Javier Mella-Norambuena
+  Paulo Coronado-Sánchez
+
+Grupo THRIVE4ALL, Facultad de Educación, Universidad Católica de la
+Santísima Concepción (Chile). Proyecto financiado por el fondo interno
+FGII04/2025 de la UCSC.
+
+Este software se distribuye bajo la licencia Apache 2.0. Ver LICENSE.
+La autoría anterior cubre también los archivos JSON del proyecto, que no
+admiten comentarios.
+
+Modelos 3D
+  assets/desktop.glb
+    Modelado por los autores. Sus titulares lo dedican al dominio público con
+    CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/deed.es
+    No se rige por la licencia Apache 2.0 del código.
+
+  assets/school-chair.glb
+    Obra de terceros. "School Chair 01", de Ethan Place, publicado en Poly
+    Haven con licencia CC0 1.0. https://polyhaven.com/a/SchoolChair_01
+    La copia incluida en este proyecto fue reducida.
+
+Los archivos de assets/collision/ se derivan de esos dos modelos.

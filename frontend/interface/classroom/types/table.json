@@ -1,0 +1,15 @@
+{
+    "type": "Model",
+    "modelURL": "models/desktop.glb",
+    "compoundShapeURL": "collision/desktop.obj",
+    "shapeType": "compound",
+    "dimensions": {
+        "x": 2.24,
+        "y": 0.74,
+        "z": 0.886
+    },
+    "dynamic": false,
+    "grab": {
+        "grabbable": false
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "type": "Shape",
+    "dimensions": {
+        "x": 0.012,
+        "y": 0.14,
+        "z": 0.012
+    },
+    "color": {
+        "red": 25,
+        "green": 25,
+        "blue": 30
+    },
+    "dynamic": true,
+    "density": 100,
+    "gravity": {
+        "x": 0,
+        "y": -9.8,
+        "z": 0
+    },
+    "velocity": {
+        "x": 0,
+        "y": -0.05,
+        "z": 0
+    },
+    "damping": 0.8,
+    "angularDamping": 0.95,
+    "grab": {
+        "grabbable": true
+    },
+    "shape": "Cylinder"
+}

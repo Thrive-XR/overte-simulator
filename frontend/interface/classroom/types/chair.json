@@ -1,0 +1,26 @@
+{
+    "type": "Model",
+    "modelURL": "models/school-chair.glb",
+    "compoundShapeURL": "collision/school-chair.obj",
+    "shapeType": "compound",
+    "dimensions": {
+        "x": 0.566,
+        "y": 1.004,
+        "z": 0.673
+    },
+    "dynamic": true,
+    "density": 100,
+    "gravity": {
+        "x": 0,
+        "y": -9.8,
+        "z": 0
+    },
+    "velocity": {
+        "x": 0,
+        "y": -0.05,
+        "z": 0
+    },
+    "grab": {
+        "grabbable": true
+    }
+}

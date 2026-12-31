@@ -1,0 +1,16 @@
+{
+    "type": "Box",
+    "dimensions": {
+        "x": 8,
+        "y": 0.1,
+        "z": 8
+    },
+    "color": {
+        "red": 120,
+        "green": 90,
+        "blue": 60
+    },
+    "grab": {
+        "grabbable": false
+    }
+}

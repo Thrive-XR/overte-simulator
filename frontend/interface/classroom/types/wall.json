@@ -1,0 +1,11 @@
+{
+    "type": "Box",
+    "color": {
+        "red": 190,
+        "green": 185,
+        "blue": 172
+    },
+    "grab": {
+        "grabbable": false
+    }
+}

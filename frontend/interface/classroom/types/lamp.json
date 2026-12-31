@@ -1,0 +1,15 @@
+{
+    "type": "Light",
+    "dimensions": {
+        "x": 12,
+        "y": 12,
+        "z": 12
+    },
+    "color": {
+        "red": 255,
+        "green": 248,
+        "blue": 235
+    },
+    "intensity": 2.0,
+    "falloffRadius": 2.0
+}
