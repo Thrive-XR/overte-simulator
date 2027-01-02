@@ -1,0 +1,34 @@
+{
+  "errors": {
+    "BAD_MESSAGE": "The message is not valid JSON with type, id and data.",
+    "NOT_IDENTIFIED": "The first message must be client.hello.",
+    "UNAUTHORIZED": "The access token is not valid.",
+    "INVALID_ROLE": "The participant role or name is not valid.",
+    "FORBIDDEN": "This participant cannot make that request.",
+    "UNKNOWN_TYPE": "The message type does not exist.",
+    "ID_REUSED": "That id was already used for a different request.",
+    "INVALID_MODE": "The mode must be real-time or sequential.",
+    "MODE_NOT_IMPLEMENTED": "Sequential mode is not available yet.",
+    "SCENE_ACTIVE": "A scene is already open.",
+    "STUDENT_MISSING": "Some students are not connected.",
+    "LOG_UNAVAILABLE": "The log could not be written. The scene did not start.",
+    "INTERNAL": "An internal error occurred."
+  },
+  "narrator": {
+    "itemTaken": "{taker} took {owner}'s item without permission.",
+    "missingStudents": "The scene cannot start. Waiting for {names}."
+  },
+  "lines": {
+    "ownerProtest": "Hey, that's mine! I didn't lend it to you.",
+    "takerExcuse": "I'm only going to use it for a moment."
+  },
+  "console": {
+    "listening": "Listening on {scheme}://{host}:{port}",
+    "tokenRequired": "Set SIM_TOKEN to accept connections from other computers.",
+    "tlsRequired": "A certificate is required to accept connections from other computers. Set tlsCertFile and tlsKeyFile.",
+    "tlsIncomplete": "Set tlsCertFile and tlsKeyFile together.",
+    "invalidScene": "Scene {scene} is not valid. Check {fields}.",
+    "parameterSaved": "Parameter {name} saved. Restart the server.",
+    "parameterRejected": "Parameter {name} does not exist or the value is not valid."
+  }
+}

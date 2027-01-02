@@ -1,0 +1,26 @@
+{
+  "name": "thrive-xr-simulator-backend",
+  "version": "0.3.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning main.ts",
+    "typecheck": "tsc",
+    "test": "tsc && node --disable-warning=ExperimentalWarning --test tests/*.test.ts",
+    "param": "node --disable-warning=ExperimentalWarning tools/parameter.ts",
+    "docs": "typedoc"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/ws": "^8.18.2",
+    "typedoc": "^0.28.20",
+    "typescript": "~6.0"
+  }
+}

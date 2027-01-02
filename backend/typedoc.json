@@ -1,0 +1,7 @@
+{
+  "entryPoints": ["adapters", "api", "application", "config", "domain", "errors", "i18n"],
+  "entryPointStrategy": "expand",
+  "out": "docs-api",
+  "validation": { "notExported": false },
+  "blockTags": ["@file", "@author", "@copyright", "@license", "@module", "@param", "@returns", "@throws"]
+}

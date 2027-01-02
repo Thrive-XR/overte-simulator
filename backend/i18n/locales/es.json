@@ -1,0 +1,34 @@
+{
+  "errors": {
+    "BAD_MESSAGE": "El mensaje no es un JSON válido con tipo, identificador y datos.",
+    "NOT_IDENTIFIED": "El primer mensaje debe ser client.hello.",
+    "UNAUTHORIZED": "La clave de acceso no es válida.",
+    "INVALID_ROLE": "El rol o el nombre del participante no es válido.",
+    "FORBIDDEN": "Este participante no puede hacer ese pedido.",
+    "UNKNOWN_TYPE": "El tipo de mensaje no existe.",
+    "ID_REUSED": "El identificador ya se usó para un pedido distinto.",
+    "INVALID_MODE": "El modo debe ser real-time o sequential.",
+    "MODE_NOT_IMPLEMENTED": "El modo secuencial todavía no está disponible.",
+    "SCENE_ACTIVE": "Ya hay una escena abierta.",
+    "STUDENT_MISSING": "Faltan estudiantes por conectar.",
+    "LOG_UNAVAILABLE": "No se pudo escribir el registro. La escena no se inició.",
+    "INTERNAL": "Ocurrió un error interno."
+  },
+  "narrator": {
+    "itemTaken": "{taker} tomó sin permiso el elemento de {owner}.",
+    "missingStudents": "No se puede iniciar la escena. Falta conectar a {names}."
+  },
+  "lines": {
+    "ownerProtest": "¡Oye, eso es mío! No te lo he prestado.",
+    "takerExcuse": "Solo lo voy a usar un momento."
+  },
+  "console": {
+    "listening": "Escuchando en {scheme}://{host}:{port}",
+    "tokenRequired": "Defina SIM_TOKEN para aceptar conexiones desde otros equipos.",
+    "tlsRequired": "Para aceptar conexiones desde otros equipos se necesita un certificado. Configure tlsCertFile y tlsKeyFile.",
+    "tlsIncomplete": "Configure tlsCertFile y tlsKeyFile juntos.",
+    "invalidScene": "La escena {scene} no es válida. Revise {fields}.",
+    "parameterSaved": "Se guardó el parámetro {name}. Reinicie el servidor.",
+    "parameterRejected": "El parámetro {name} no existe o el valor no es válido."
+  }
+}
